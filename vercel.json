@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "index.py": {
+      "runtime": "@vercel/python@3.11"
+    }
+  },
+  "routes": [
+    { "src": "/(.*)", "dest": "index.py" }
+  ],
+  "regions": ["bom1"]
+}
